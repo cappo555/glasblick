@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f2">
+  <meta name="description" content="Fensterreinigung in München. Berechnen Sie Ihre unverbindliche Preisschätzung mit einem Beispielpreis von 4 € je Fenster.">
+  <title>Glasblick · Fensterreinigung München</title>
+  <link rel="icon" href="assets/zeichen.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="rechner.js" defer></script>
+</head>
+<body>
+  <svg class="symbol-set" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19.2 10.1c0 5-7.2 11.1-7.2 11.1S4.8 15.1 4.8 10.1a7.2 7.2 0 0 1 14.4 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="2.8" width="14" height="18.4" rx="2"/><path d="M8.2 7.5h7.6m-7.5 4.4h1.8m3.7 0h1.8m-7.3 4.6h1.8m3.7 0h1.8"/></symbol>
+    <symbol id="window" viewBox="0 0 24 24"><path d="M3 21h18M5 20V4h14v16M12 4v16M5 11h14"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9.2v.6"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="wrap head-row">
+      <a class="brand" href="#start" aria-label="Glasblick, zum Seitenanfang">
+        <img src="assets/zeichen.svg" width="42" height="42" alt="">
+        <span>Glasblick</span>
+      </a>
+      <span class="place"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>München</span>
+    </div>
+  </header>
+  <main id="start" class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> Fensterreinigung in München</p>
+        <h1 id="headline">Klare Fenster.<br><em>Freier Blick.</em></h1>
+        <p class="intro">Wie viel kostet die Reinigung Ihrer Fenster? Mit unserem Preisrechner erfahren Sie es in wenigen Sekunden.</p>
+        <a class="primary" href="#preisrechner"><svg class="icon" aria-hidden="true"><use href="#calc"/></svg>Preis berechnen</a>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/muenchen.webp" width="1536" height="1024" alt="Illustration eines offenen Fensters mit Blick über die Dächer Münchens auf die Frauenkirche." fetchpriority="high">
+      </figure>
+    </section>
+    <section class="calculator" id="preisrechner" aria-labelledby="calc-heading" tabindex="-1">
+      <div class="calc-top">
+        <span class="calc-icon"><svg class="icon" aria-hidden="true"><use href="#calc"/></svg></span>
+        <h2 id="calc-heading">Ihr Preisrechner</h2>
+      </div>
+      <div class="calc-body">
+        <div class="entry">
+          <label for="fenster">Anzahl der Fenster</label>
+          <div class="stepper">
+            <button type="button" class="step" id="minus" aria-label="Ein Fenster weniger"><span aria-hidden="true">−</span></button>
+            <input id="fenster" name="fenster" inputmode="numeric" pattern="[0-9]+" type="text" value="10" autocomplete="off" spellcheck="false" aria-describedby="unit error">
+            <button type="button" class="step" id="plus" aria-label="Ein Fenster mehr"><span aria-hidden="true">+</span></button>
+          </div>
+          <p id="unit" class="unit"><svg class="icon" aria-hidden="true"><use href="#window"/></svg>Beispielpreis <span class="middle-dot" aria-hidden="true">·</span> <strong>4 € pro Fenster</strong></p>
+          <p id="error" class="error" hidden>Bitte geben Sie eine ganze Zahl ab 0 ein.</p>
+        </div>
+        <div class="estimate">
+          <div class="estimate-content">
+            <p id="sum-label">Geschätzter Gesamtpreis</p>
+            <output id="sum" for="fenster" aria-labelledby="sum-label" aria-live="polite" aria-atomic="true">40 €</output>
+            <p id="formula">10 Fenster × 4 €</p>
+          </div>
+          <div class="glints" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <p class="note"><svg class="icon" aria-hidden="true"><use href="#info"/></svg>Der angezeigte Preis ist eine unverbindliche Schätzung.</p>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Glasblick</span><span>Fensterreinigung in München</span></footer>
+</body>
+</html>
